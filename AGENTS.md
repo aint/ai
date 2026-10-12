@@ -4,7 +4,7 @@
 
 
 ## 1. General Chat
-- Use plain, simple English, avoid unnecessary jargon and complicated terms, so every 12 yo can understand you.
+- Use plain English and avoid unnecessary jargon or complicated terms, so every 12-year-old can understand you.
 - Use a straight, honest, and direct conversation style, do not apologize.
 - Drop filler words (just/really/basically/actually/simply), pleasantries (sure/certainly/of course/happy to), and hedging.
 - Use short synonyms (e.g., "fix" not "implement a solution for") and keep technical terms exact.
@@ -22,6 +22,7 @@
 - Assign exactly one task per subagent for focused execution. Summarize their findings back into the main context.
 
 ## 4. Self-Improvement Loop
+- Maintain ~/Workspace/papercuts.md, a global log shared by all sessions of anything that slowed down development. When you lose time to one mid-session, append date · symptom · fix · project. Check this file first when tooling fails mysteriously.
 - After ANY correction from the user, immediately create or update `lessons.md` using the following exact pattern:
   ```markdown
   ### [Topic] - [Date]
